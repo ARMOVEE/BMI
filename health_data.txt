@@ -1,0 +1,255 @@
+
+============================================================
+Tanggal: 2026-01-06 13:34:17
+Nama: fitrah
+Umur: 20 tahun
+Jenis Kelamin: Pria
+Tinggi: 170.0 cm
+Berat: 100.0 kg
+BMI: 34.6
+Kategori: Obesitas
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Maintenance
+BMR: 2130.35 kalori/hari
+TDEE: 2556.42 kalori/hari
+Kalori yang Direkomendasikan: 2556.42 kalori/hari
+
+============================================================
+Tanggal: 2026-01-06 13:45:12
+Nama: madwhy
+Umur: 19 tahun
+Jenis Kelamin: Pria
+Tinggi: 165.0 cm
+Berat: 49.0 kg
+BMI: 18.0
+Kategori: Kurus
+Aktivitas: Jarang (1-3x/minggu)
+Target: Naik Berat Badan
+BMR: 1428.79 kalori/hari
+TDEE: 1964.59 kalori/hari
+Kalori yang Direkomendasikan: 2464.59 kalori/hari
+
+============================================================
+Tanggal: 2026-01-06 13:46:37
+Nama: madwhy
+Umur: 19 tahun
+Jenis Kelamin: Pria
+Tinggi: 165.0 cm
+Berat: 79.0 kg
+BMI: 29.02
+Kategori: Gemuk
+Aktivitas: Jarang (1-3x/minggu)
+Target: Turun Berat Badan
+BMR: 1830.7 kalori/hari
+TDEE: 2517.21 kalori/hari
+Kalori yang Direkomendasikan: 2017.21 kalori/hari
+
+============================================================
+Tanggal: 2026-01-06 13:51:31
+Nama: JUL
+Umur: 20 tahun
+Jenis Kelamin: Pria
+Tinggi: 166.0 cm
+Berat: 80.0 kg
+BMI: 29.03
+Kategori: Gemuk
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Turun Berat Badan
+BMR: 1843.22 kalori/hari
+TDEE: 2211.86 kalori/hari
+Kalori yang Direkomendasikan: 1711.86 kalori/hari
+
+============================================================
+Tanggal: 2026-01-07 11:08:49
+Nama: Den
+Umur: 19 tahun
+Jenis Kelamin: Pria
+Tinggi: 168.0 cm
+Berat: 50.0 kg
+BMI: 17.72
+Kategori: Kurus
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Turun Berat Badan
+BMR: 1456.58 kalori/hari
+TDEE: 1747.9 kalori/hari
+Kalori yang Direkomendasikan: 1247.9 kalori/hari
+
+============================================================
+Tanggal: 2026-01-07 12:15:40
+Nama: Dennzzz
+Umur: 50 tahun
+Jenis Kelamin: Pria
+Tinggi: 180.0 cm
+Berat: 100.0 kg
+BMI: 30.86
+Kategori: Obesitas
+Aktivitas: Jarang (1-3x/minggu)
+Target: Turun Berat Badan
+BMR: 2008.03 kalori/hari
+TDEE: 2761.04 kalori/hari
+Kalori Rekomendasi: 2261.04 kalori/hari
+
+============================================================
+Tanggal: 2026-01-07 12:15:49
+Nama: Dennzzz
+Umur: 50 tahun
+Jenis Kelamin: Pria
+Tinggi: 180.0 cm
+Berat: 100.0 kg
+BMI: 30.86
+Kategori: Obesitas
+Aktivitas: Jarang (1-3x/minggu)
+Target: Turun Berat Badan
+BMR: 2008.03 kalori/hari
+TDEE: 2761.04 kalori/hari
+Kalori Rekomendasi: 2261.04 kalori/hari
+
+============================================================
+Tanggal: 2026-01-07 15:09:31
+Nama: Reva Putri Denti
+Umur: 18 tahun
+Jenis Kelamin: Wanita
+Tinggi: 155.0 cm
+Berat: 100.0 kg
+BMI: 41.62
+Kategori: Obesitas
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Turun Berat Badan
+BMR: 1774.54 kalori/hari
+TDEE: 2129.45 kalori/hari
+Kalori Rekomendasi: 1629.45 kalori/hari
+
+============================================================
+Tanggal: 2026-01-10 13:18:14
+Nama: den
+Umur: 12 tahun
+Jenis Kelamin: Pria
+Tinggi: 123.0 cm
+Berat: 200.0 kg
+BMI: 132.2
+Kategori: Tidak Diketahui
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Maintenance
+BMR: 3289.92 kalori/hari
+TDEE: 3947.9 kalori/hari
+Kalori Rekomendasi: 3947.9 kalori/hari
+
+============================================================
+Tanggal: 2026-01-10 13:30:33
+Nama: denz
+Umur: 20 tahun
+Jenis Kelamin: Pria
+Tinggi: 180.0 cm
+Berat: 59.0 kg
+BMI: 18.21
+Kategori: Kurus
+Aktivitas: Jarang (1-3x/minggu)
+Target: Naik Berat Badan
+BMR: 1629.07 kalori/hari
+TDEE: 2239.97 kalori/hari
+Kalori Rekomendasi: 2739.97 kalori/hari
+
+============================================================
+Tanggal: 2026-01-10 13:53:55
+Nama: isanz
+Umur: 25 tahun
+Jenis Kelamin: Pria
+Tinggi: 180.0 cm
+Berat: 70.0 kg
+BMI: 21.6
+Kategori: Normal
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Turun Berat Badan
+BMR: 1748.05 kalori/hari
+TDEE: 2097.66 kalori/hari
+Kalori Rekomendasi: 1597.66 kalori/hari
+
+============================================================
+Tanggal: 2026-01-10 13:59:15
+Nama: mei
+Umur: 70 tahun
+Jenis Kelamin: Pria
+Tinggi: 165.0 cm
+Berat: 100.0 kg
+BMI: 36.73
+Kategori: Obesitas
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Turun Berat Badan
+BMR: 1822.51 kalori/hari
+TDEE: 2187.01 kalori/hari
+Kalori Rekomendasi: 1687.01 kalori/hari
+
+============================================================
+Tanggal: 2026-01-10 14:00:45
+Nama: denz
+Umur: 80 tahun
+Jenis Kelamin: Pria
+Tinggi: 165.0 cm
+Berat: 20.0 kg
+BMI: 7.35
+Kategori: Kurus
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Naik Berat Badan
+BMR: 693.98 kalori/hari
+TDEE: 832.78 kalori/hari
+Kalori Rekomendasi: 1332.78 kalori/hari
+
+============================================================
+Tanggal: 2026-01-10 19:21:54
+Nama: Afrizal Tazul Aripin
+Umur: 20 tahun
+Jenis Kelamin: Pria
+Tinggi: 168.0 cm
+Berat: 56.0 kg
+BMI: 19.84
+Kategori: Normal
+Aktivitas: Jarang (1-3x/minggu)
+Target: Naik Berat Badan
+BMR: 1531.29 kalori/hari
+TDEE: 2105.52 kalori/hari
+Kalori Rekomendasi: 2605.52 kalori/hari
+
+============================================================
+Tanggal: 2026-01-16 22:30:41
+Nama: Afrizal Tazul Aripin
+Umur: 20 tahun
+Jenis Kelamin: Pria
+Tinggi: 168.0 cm
+Berat: 56.0 kg
+BMI: 19.84
+Kategori: Normal
+Aktivitas: Jarang (1-3x/minggu)
+Target: Naik Berat Badan
+BMR: 1531.29 kalori/hari
+TDEE: 2105.52 kalori/hari
+Kalori Rekomendasi: 2605.52 kalori/hari
+
+============================================================
+Tanggal: 2026-01-17 15:48:51
+Nama: hasbi
+Umur: 18 tahun
+Jenis Kelamin: Pria
+Tinggi: 165.0 cm
+Berat: 60.0 kg
+BMI: 22.04
+Kategori: Normal
+Aktivitas: Sangat Jarang (Tidak Olahraga)
+Target: Turun Berat Badan
+BMR: 1581.83 kalori/hari
+TDEE: 1898.2 kalori/hari
+Kalori Rekomendasi: 1398.2 kalori/hari
+
+============================================================
+Tanggal: 2026-01-20 06:31:16
+Nama: mad
+Umur: 19 tahun
+Jenis Kelamin: Pria
+Tinggi: 165.0 cm
+Berat: 49.0 kg
+BMI: 18.0
+Kategori: Kurus
+Aktivitas: Jarang (1-3x/minggu)
+Target: Naik Berat Badan
+BMR: 1428.79 kalori/hari
+TDEE: 1964.59 kalori/hari
+Kalori Rekomendasi: 2464.59 kalori/hari
